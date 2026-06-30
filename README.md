@@ -17,7 +17,7 @@ Core user flow
 - User tests “what-if” scenarios.
 - App generates a consultant-style report.
 
-## Current milestones: data foundation through AI Strategy Advisor
+## Current milestones: complete workflow through Executive Consulting Report
 
 Milestone 1 provides CSV upload, explicit schema mapping, deterministic cleaning,
 data-quality validation, train/test drift diagnostics, a Streamlit dataset-health
@@ -45,6 +45,18 @@ observations, intervention hypotheses, and ranked business recommendations.
 Recommendations include benefits, drawbacks, difficulty, rule-match confidence,
 non-causal safeguards, and structured scenario assumptions reserved for the
 future What-If simulator.
+
+Milestone 6 adds a validated What-If Simulator linked to Advisor presets. It
+restricts edits to approved actionable model inputs, preserves an immutable
+current state, recalculates probability and SHAP drivers, refreshes strategy
+rankings, and labels every comparison as model sensitivity rather than causal
+intervention impact.
+
+Milestone 7 adds a thirteen-section Executive Consulting Report that integrates
+the current validation, modeling, explainability, fairness, strategy, and
+scenario evidence. It applies an explicit deployment-readiness gate, includes a
+plain-language model card, preserves non-causal and non-discrimination caveats,
+and generates a standalone downloadable HTML report.
 
 ### Run the app
 
